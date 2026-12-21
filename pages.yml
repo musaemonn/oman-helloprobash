@@ -1,0 +1,74 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+  - name: posts
+    label: হ্যালো ওমান — লেখা
+    type: collection
+    path: posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, status, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: শিরোনাম (যা মনে আসে লিখুন)
+        type: string
+        required: true
+      - name: status
+        label: কী করবো?
+        type: select
+        default: draft
+        options:
+          values:
+            - value: draft
+              label: "Draft — Claude সাজিয়ে পোস্ট করবে"
+            - value: publish
+              label: "Publish — এখনই সাইটে দেখাও"
+      - name: date
+        label: তারিখ
+        type: date
+      - name: category
+        label: বিষয়
+        type: select
+        default: life
+        options:
+          values:
+            - { value: visa, label: "ভিসা ও কাগজপত্র" }
+            - { value: business, label: "ব্যবসা ও কোম্পানি" }
+            - { value: jobs, label: "চাকরি ও বেতন" }
+            - { value: money, label: "টাকা ও রেমিট্যান্স" }
+            - { value: travel, label: "ঘোরাঘুরি" }
+            - { value: life, label: "প্রবাস জীবন" }
+            - { value: law, label: "আইন ও নিয়ম" }
+      - name: image
+        label: ছবি (নিজের তোলা হলে সবচেয়ে ভালো)
+        type: image
+      - name: body
+        label: মূল লেখা — এলোমেলো হলেও সমস্যা নেই
+        type: rich-text
+      - name: experience
+        label: আমার অভিজ্ঞতা (মুসা ইমনের নিজের কথা)
+        type: text
+      - name: description
+        label: সংক্ষেপ (Claude লিখে দেবে)
+        type: text
+      - name: slug
+        label: লিংক নাম (Claude ঠিক করবে)
+        type: string
+      - name: title_en
+        label: English title (Claude লিখবে)
+        type: string
+      - name: description_en
+        label: English summary (Claude লিখবে)
+        type: text
+      - name: body_en
+        label: English article (Claude লিখবে)
+        type: text
+      - name: experience_en
+        label: English experience (Claude লিখবে)
+        type: text

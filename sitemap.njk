@@ -3,7 +3,9 @@ permalink: /sitemap.xml
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>{{ site.url }}/</loc></url>
-{% for p in collections.posts %}<url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.date | iso }}</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>{{ site.url }}/</loc><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en/"/></url>
+<url><loc>{{ site.url }}/en/</loc><xhtml:link rel="alternate" hreflang="bn" href="{{ site.url }}/"/></url>
+{% for p in collections.posts %}<url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.date | iso }}</lastmod>{% if p.data.title_en %}<xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en/{{ p.data.slug or p.page.fileSlug }}/"/>{% endif %}</url>
+{% endfor %}{% for p in collections.postsEn %}<url><loc>{{ site.url }}/en/{{ p.data.slug or p.page.fileSlug }}/</loc><lastmod>{{ p.date | iso }}</lastmod><xhtml:link rel="alternate" hreflang="bn" href="{{ site.url }}{{ p.url }}"/></url>
 {% endfor %}</urlset>

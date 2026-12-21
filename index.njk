@@ -1,36 +1,9 @@
 ---
 layout: base.njk
 permalink: /
+lang: bn
+bnUrl: /
+enUrl: /en/
 ---
-<section class="hero"><div class="wrap">
-  <h1>ওমান নিয়ে সব প্রশ্নের উত্তর, <span>১০ বছরের বাস্তব অভিজ্ঞতা থেকে</span></h1>
-  <p>ভিসা, চাকরি, ব্যবসা, রিয়াল রেট, আইন, ঘোরার জায়গা — যারা ওমানে যেতে চান বা আছেন, তাদের জন্য বাংলায় সহজ গাইড।</p>
-  <div class="search"><input id="q" type="search" placeholder="কী জানতে চান? যেমন: ওমানে কোম্পানি খোলা" aria-label="খুঁজুন"></div>
-</div></section>
-<div class="wrap">
-  <div class="chips" id="chips">
-    <button class="chip on" data-c="">সব</button>
-    {% for key, label in site.categories %}<button class="chip" data-c="{{ key }}">{{ label }}</button>{% endfor %}
-  </div>
-  <div class="grid" id="grid">
-    {% for p in collections.posts %}
-    <a class="card" href="{{ p.url }}" data-c="{{ p.data.category }}" data-t="{{ p.data.title }} {{ p.data.description }}">
-      <div class="ph">{% if p.data.image %}<img src="{{ p.data.image }}" alt="" loading="lazy">{% else %}<b>{{ site.categories[p.data.category] or "ওমান গাইড" }}</b>{% endif %}</div>
-      <div class="in"><span class="cat">{{ site.categories[p.data.category] or "প্রবাস জীবন" }}</span><h3>{{ p.data.title }}</h3>
-      <p>{{ (p.data.description or (p.content | strip)) | truncate(110) }}</p><span class="meta">{{ p.date | bnDate }}</span></div>
-    </a>
-    {% endfor %}
-    <div class="empty" id="empty" {% if collections.posts.length %}hidden{% endif %}>নতুন গাইড আসছে খুব শীঘ্রই। চোখ রাখুন!</div>
-  </div>
-  {% include "author.njk" %}
-  {% include "app.njk" %}
-</div>
-<script>
-(function(){
-  var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('#grid .card')),cat='',empty=document.getElementById('empty');
-  function run(){var t=q.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=(!cat||c.dataset.c===cat)&&(!t||c.dataset.t.toLowerCase().indexOf(t)>-1);c.hidden=!ok;if(ok)n++});empty.hidden=n>0;}
-  q.addEventListener('input',run);
-  document.querySelectorAll('#chips .chip').forEach(function(b){b.onclick=function(){document.querySelectorAll('#chips .chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');cat=b.dataset.c;run();}});
-})();
-</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ওমান গাইড | হ্যালো প্রবাস","url":"{{ site.url }}","inLanguage":"bn","publisher":{"@type":"Organization","name":"Hello Probash"}}</script>
+{%- set L = "bn" -%}{%- set items = collections.posts -%}
+{% include "listing.njk" %}
