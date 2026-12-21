@@ -1,0 +1,17 @@
+---
+pagination:
+  data: collections.postsEn
+  size: 1
+  alias: p
+permalink: "/en/{{ p.data.slug or p.page.fileSlug }}/"
+layout: base.njk
+lang: en
+eleventyComputed:
+  pTitle: "{{ p.data.title_en }}"
+  pDesc: "{{ p.data.description_en }}"
+  pImage: "{{ p.data.image }}"
+  bnUrl: "{{ p.url }}"
+  enUrl: "/en/{{ p.data.slug or p.page.fileSlug }}/"
+---
+{%- set L = "en" -%}{%- set head = p.data.title_en -%}{%- set html = p.data.body_en | md -%}{%- set xp = p.data.experience_en -%}{%- set img = p.data.image -%}{%- set cat = p.data.category -%}{%- set when = p.date -%}{%- set other = p.url -%}
+{% include "article.njk" %}
