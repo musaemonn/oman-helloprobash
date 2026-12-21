@@ -1,0 +1,38 @@
+{
+  "bn": {
+    "brand": "হ্যালো ওমান", "sub": "ওমানের সব তথ্য, এক জায়গায়",
+    "siteTitle": "হ্যালো ওমান | ওমান নিয়ে সব তথ্য বাংলায়",
+    "desc": "ওমানের ভিসা, চাকরি, বেতন, ব্যবসা, রিয়াল রেট, আইন ও ঘোরার জায়গা — সব তথ্য বাংলায়। ওমানে ১০ বছরের বাস্তব অভিজ্ঞতা থেকে লিখছেন মুসা ইমন।",
+    "h1a": "ওমান নিয়ে যা জানতে চান,", "h1b": "সব উত্তর এক জায়গায়",
+    "lead": "ভিসা, চাকরি, ব্যবসা, রিয়াল রেট, আইন, ঘোরার জায়গা — যারা ওমানে যেতে চান বা আছেন, সবার জন্য সহজ ও নির্ভরযোগ্য তথ্য।",
+    "search": "কী জানতে চান? যেমন: ওমানে কোম্পানি খোলা", "all": "সব",
+    "empty": "এই বিষয়ে লেখা এখনো আসেনি। শীঘ্রই আসছে!",
+    "news": "ওমানের খবর", "newsLong": "ওমানের সর্বশেষ খবর পড়ুন হ্যালো প্রবাসে",
+    "newsBtn": "খবর পড়ুন", "otherLang": "English", "otherHome": "/en/",
+    "by": "লিখেছেন", "author": "মুসা ইমন", "exp": "মুসা ইমনের অভিজ্ঞতা",
+    "authorTitle": "লিখছেন মুসা ইমন",
+    "authorBio": "২০১৭ সালে একজন নির্মাণশ্রমিক হিসেবে ওমানে যাত্রা। প্রায় ১০ বছর ওমানে থেকে গড়ে তুলেছেন হ্যালো প্রবাস, MusaFly ও হ্যালো প্রবাস সেবা। এখানে যা লেখেন, তা নিজের চোখে দেখা ও নিজের হাতে করা অভিজ্ঞতা থেকে।",
+    "appTitle": "হ্যালো প্রবাস সেবা অ্যাপ", "appText": "ওমানে চাকরি, দূতাবাস, ডাক্তার, বাসা ভাড়া — সব এক অ্যাপে। ১০,০০০+ ডাউনলোড।", "appBtn": "ফ্রি ডাউনলোড",
+    "shareFb": "ফেসবুকে শেয়ার", "shareWa": "হোয়াটসঅ্যাপে পাঠান",
+    "foot": "ওমান নিয়ে বাংলায় নির্ভরযোগ্য তথ্য — বাস্তব অভিজ্ঞতা থেকে। হ্যালো প্রবাসের একটি প্রতিষ্ঠান।",
+    "family": "হ্যালো প্রবাস পরিবার", "rights": "সর্বস্বত্ব সংরক্ষিত।", "home": "হোম"
+  },
+  "en": {
+    "brand": "Hello Oman", "sub": "Everything about Oman",
+    "siteTitle": "Hello Oman | Your Complete Guide to Living & Working in Oman",
+    "desc": "Oman visas, jobs, salaries, company setup, currency rates, laws and places to visit — practical guides from 10 years of real experience in Oman by Musa Emon.",
+    "h1a": "Everything you need to know", "h1b": "about Oman, in one place",
+    "lead": "Visas, jobs, business setup, OMR rates, laws and travel — simple, reliable guides for anyone moving to or living in Oman.",
+    "search": "What do you want to know? e.g. company setup in Oman", "all": "All",
+    "empty": "No guides in this topic yet. Coming soon!",
+    "news": "Oman News", "newsLong": "Read the latest Oman news on Hello Probash",
+    "newsBtn": "Read news", "otherLang": "বাংলা", "otherHome": "/",
+    "by": "By", "author": "Musa Emon", "exp": "Musa Emon's experience",
+    "authorTitle": "Written by Musa Emon",
+    "authorBio": "Musa Emon moved to Oman in 2017 as a construction worker and spent about 10 years there, building Hello Probash, MusaFly and the Hello Probash Sheba app. Everything here comes from first-hand experience.",
+    "appTitle": "Hello Probash Sheba app", "appText": "Jobs, embassy info, doctors and housing in Oman — all in one app. 10,000+ downloads.", "appBtn": "Free download",
+    "shareFb": "Share on Facebook", "shareWa": "Send on WhatsApp",
+    "foot": "Reliable, experience-based information about Oman. A part of Hello Probash.",
+    "family": "Hello Probash family", "rights": "All rights reserved.", "home": "Home"
+  }
+}

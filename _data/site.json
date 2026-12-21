@@ -1,16 +1,12 @@
 {
-  "url": "https://oman.helloprobash.com",
-  "name": "ওমান গাইড | হ্যালো প্রবাস",
-  "short": "ওমান গাইড",
-  "description": "ওমান নিয়ে বাংলায় সব প্রশ্নের উত্তর — ভিসা, চাকরি, ব্যবসা, রিয়াল রেট, ঘোরার জায়গা। ওমানে ১০ বছরের বাস্তব অভিজ্ঞতা থেকে লিখছেন মুসা ইমন।",
-  "author": "মুসা ইমন",
+  "url": "https://helloomanbangla.com",
   "categories": {
-    "visa": "ভিসা ও কাগজপত্র",
-    "business": "ব্যবসা ও কোম্পানি",
-    "jobs": "চাকরি ও বেতন",
-    "money": "টাকা ও রেমিট্যান্স",
-    "travel": "ঘোরাঘুরি",
-    "life": "প্রবাস জীবন",
-    "law": "আইন ও নিয়ম"
+    "visa":     {"bn": "ভিসা ও কাগজপত্র", "en": "Visa & Documents"},
+    "business": {"bn": "ব্যবসা ও কোম্পানি", "en": "Business & Company"},
+    "jobs":     {"bn": "চাকরি ও বেতন", "en": "Jobs & Salary"},
+    "money":    {"bn": "টাকা ও রেমিট্যান্স", "en": "Money & Remittance"},
+    "travel":   {"bn": "ঘোরাঘুরি", "en": "Travel in Oman"},
+    "life":     {"bn": "প্রবাস জীবন", "en": "Life in Oman"},
+    "law":      {"bn": "আইন ও নিয়ম", "en": "Laws & Rules"}
   }
 }
