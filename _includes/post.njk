@@ -1,0 +1,20 @@
+---
+layout: base.njk
+---
+<article class="wrap art">
+  <div class="crumb"><a href="/">ওমান গাইড</a> › {{ site.categories[category] or "প্রবাস জীবন" }}</div>
+  <h1>{{ title }}</h1>
+  <div class="byline"><img src="/assets/musa-emon.webp" alt="মুসা ইমন"><span><b>মুসা ইমন</b> · {{ page.date | bnDate }}</span></div>
+  {% if image %}<div class="cover"><img src="{{ image }}" alt="{{ title }}"></div>{% endif %}
+  <div class="body">{{ content | safe }}</div>
+  {% if experience %}
+  <div class="exp"><div class="h"><img src="/assets/musa-emon.webp" alt="">মুসা ইমনের অভিজ্ঞতা</div><p>{{ experience }}</p></div>
+  {% endif %}
+  <div class="share">
+    <a href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url + page.url) | urlencode }}" target="_blank" rel="noopener">ফেসবুকে শেয়ার</a>
+    <a href="https://wa.me/?text={{ (title + ' ' + site.url + page.url) | urlencode }}" target="_blank" rel="noopener">হোয়াটসঅ্যাপে পাঠান</a>
+  </div>
+  {% include "author.njk" %}
+  {% include "app.njk" %}
+</article>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ title | json | safe }},"datePublished":"{{ page.date | iso }}","inLanguage":"bn","author":{"@type":"Person","name":"Musa Emon","url":"https://musaemon.com"},"publisher":{"@type":"Organization","name":"Hello Probash","logo":{"@type":"ImageObject","url":"{{ site.url }}/assets/helloprobash-logo.webp"}},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"{% if image %},"image":"{{ site.url }}{{ image }}"{% endif %}}</script>
