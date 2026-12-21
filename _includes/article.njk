@@ -1,0 +1,17 @@
+{%- set T = t[L] -%}
+<article class="wrap art">
+  <div class="crumb"><span><a href="{{ '/en/' if L == 'en' else '/' }}">{{ T.brand }}</a> › {{ site.categories[cat][L] }}</span>{% if other %}<a href="{{ other }}">{{ T.otherLang }} →</a>{% endif %}</div>
+  <h1>{{ head }}</h1>
+  <div class="byline"><img src="/assets/musa-emon.webp" alt=""><span>{{ T.by }} <b>{{ T.author }}</b> · {{ when | fmtDate(L) }}</span></div>
+  {% if img %}<div class="cover"><img src="{{ img }}" alt="{{ head }}"></div>{% endif %}
+  <div class="body">{{ html | safe }}</div>
+  {% if xp %}<div class="exp"><div class="h"><img src="/assets/musa-emon.webp" alt="">{{ T.exp }}</div><p>{{ xp }}</p></div>{% endif %}
+  <div class="share">
+    <a href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url + page.url) | urlencode }}" target="_blank" rel="noopener">{{ T.shareFb }}</a>
+    <a href="https://wa.me/?text={{ (head + ' ' + site.url + page.url) | urlencode }}" target="_blank" rel="noopener">{{ T.shareWa }}</a>
+  </div>
+  {% include "newsband.njk" %}
+  {% include "author.njk" %}
+  {% include "app.njk" %}
+</article>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ head | json | safe }},"datePublished":"{{ when | iso }}","inLanguage":"{{ L }}","author":{"@type":"Person","name":"Musa Emon","url":"https://musaemon.com"},"publisher":{"@type":"Organization","name":"Hello Oman · Hello Probash","logo":{"@type":"ImageObject","url":"{{ site.url }}/assets/hellooman-logo.webp"}},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"{% if img %},"image":"{{ site.url }}{{ img }}"{% endif %}}</script>
