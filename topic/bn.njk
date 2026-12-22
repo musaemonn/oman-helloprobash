@@ -1,0 +1,19 @@
+---
+pagination:
+  data: site.categories
+  size: 1
+  resolve: keys
+  alias: cat
+permalink: "/topic/{{ cat }}/"
+layout: base.njk
+lang: bn
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  pTitle: "{{ site.categories[cat].bn | safe }}"
+  pDesc: "{{ site.categories[cat].bn | safe }} — {{ t.bn.desc | safe }}"
+  bnUrl: "/topic/{{ cat }}/"
+  enUrl: "/en/topic/{{ cat }}/"
+  noindex: "{% if not (collections.posts | byCat(cat) | length) %}1{% endif %}"
+---
+{%- set L = "bn" -%}{%- set items = collections.posts | byCat(cat) -%}
+{% include "listing.njk" %}

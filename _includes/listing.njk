@@ -1,14 +1,16 @@
 {%- set T = t[L] -%}
-<section class="hero"><div class="wrap">
-  <h1>{{ T.h1a }} <span>{{ T.h1b }}</span></h1>
-  <p>{{ T.lead }}</p>
-  <div class="search"><input id="q" type="search" placeholder="{{ T.search }}" aria-label="search"></div>
+{%- set home = '/en/' if L == 'en' else '/' -%}
+<section class="hero{{ ' sm' if cat }}"><div class="wrap">
+  {% if cat %}<h1>{{ site.categories[cat][L] }}</h1><p>{{ T.topicLead }}</p>
+  {% else %}<h1>{{ T.h1a }} <span>{{ T.h1b }}</span></h1><p>{{ T.lead }}</p>{% endif %}
+  <form class="search" id="sf" action="{{ home }}" method="get" role="search"><input id="q" name="q" type="search" placeholder="{{ T.search }}" aria-label="{{ T.searchBtn }}" autocomplete="off"><button type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>{{ T.searchBtn }}</button></form>
 </div></section>
-<div class="wrap">
-  <div class="chips" id="chips">
-    <button class="chip on" data-c="">{{ T.all }}</button>
-    {% for key, c in site.categories %}<button class="chip" data-c="{{ key }}">{{ c[L] }}</button>{% endfor %}
-  </div>
+<div class="wrap" id="list" style="scroll-margin-top:70px">
+  <nav class="chips" id="chips">
+    <a class="chip{{ ' on' if not cat }}" href="{{ home }}">{{ T.all }}</a>
+    {% for key, c in site.categories %}<a class="chip{{ ' on' if cat == key }}" href="{{ '/en' if L == 'en' else '' }}/topic/{{ key }}/">{{ c[L] }}</a>{% endfor %}
+  </nav>
+  {% if cat %}<div style="margin-top:18px">{% include "ad.njk" %}</div>{% endif %}
   <div class="grid" id="grid">
     {% for p in items %}
     {%- set ttl = p.data.title_en if L == 'en' else p.data.title -%}
@@ -20,15 +22,21 @@
       <p>{{ (dsc or ((p.data.body_en | md) if L == 'en' else p.content) | strip) | truncate(110) }}</p><span class="meta">{{ p.date | fmtDate(L) }}</span></div>
     </a>
     {% endfor %}
-    <div class="empty" id="empty" {% if items.length %}hidden{% endif %}>{{ T.empty }}</div>
+    <div class="empty" id="empty" {% if items.length %}hidden{% endif %}><b id="emptyT">{{ T.empty }}</b><span>{{ T.emptySoon }}</span><br><a href="{{ home }}">{{ T.seeAll }}</a></div>
   </div>
   {% include "newsband.njk" %}
   {% include "author.njk" %}
   {% include "app.njk" %}
 </div>
-<script>
-(function(){var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('#grid .card')),cat='',empty=document.getElementById('empty');
-function run(){var t=q.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=(!cat||c.dataset.c===cat)&&(!t||c.dataset.t.toLowerCase().indexOf(t)>-1);c.hidden=!ok;if(ok)n++});empty.hidden=n>0;}
-q.addEventListener('input',run);document.querySelectorAll('#chips .chip').forEach(function(b){b.onclick=function(){document.querySelectorAll('#chips .chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');cat=b.dataset.c;run();}});})();
-</script>
+{% if not cat %}<script>
+(function(){var q=document.getElementById('q'),f=document.getElementById('sf'),cards=[].slice.call(document.querySelectorAll('#grid .card')),empty=document.getElementById('empty'),et=document.getElementById('emptyT'),none={{ T.noHit | json | safe }},base=et.textContent,idx=null,load=null;
+function n(s){return String(s||'').normalize('NFC').toLowerCase()}
+function get(){return load||(load=fetch('/search-{{ L }}.json').then(function(r){return r.json()}).then(function(a){idx={};a.forEach(function(x){idx[x.u]=n(x.t)})}).catch(function(){}))}
+function run(){var w=n(q.value).split(/\s+/).filter(Boolean),c=0;cards.forEach(function(k){var h=n(k.dataset.t)+' '+((idx&&idx[k.getAttribute('href')])||''),ok=w.every(function(x){return h.indexOf(x)>-1});k.hidden=!ok;if(ok)c++});
+empty.hidden=c>0;et.textContent=w.length?none.replace('%s',q.value.trim()):base}
+function go(scroll){run();get().then(run);if(scroll)document.getElementById('list').scrollIntoView({behavior:'smooth'})}
+q.addEventListener('input',function(){go(false)});
+f.addEventListener('submit',function(e){e.preventDefault();q.blur();history.replaceState(null,'',q.value.trim()?'?q='+encodeURIComponent(q.value.trim()):location.pathname);go(true)});
+var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;go(true)}})();
+</script>{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"{{ T.brand }}","url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ L }}","publisher":{"@type":"Organization","name":"Hello Probash"}}</script>

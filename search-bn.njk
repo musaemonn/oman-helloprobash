@@ -1,0 +1,5 @@
+---
+permalink: /search-bn.json
+eleventyExcludeFromCollections: true
+---
+[{% for p in collections.posts %}{"u":{{ p.url | json | safe }},"t":{{ (p.data.title + " " + site.categories[p.data.category].bn + " " + (p.content | strip) + " " + (p.data.experience or "")) | json | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]

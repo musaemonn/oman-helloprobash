@@ -1,9 +1,10 @@
 {%- set T = t[L] -%}
 <article class="wrap art">
-  <div class="crumb"><span><a href="{{ '/en/' if L == 'en' else '/' }}">{{ T.brand }}</a> › {{ site.categories[cat][L] }}</span>{% if other %}<a href="{{ other }}">{{ T.otherLang }} →</a>{% endif %}</div>
+  <div class="crumb"><span><a href="{{ '/en/' if L == 'en' else '/' }}">{{ T.brand }}</a> › <a href="{{ '/en' if L == 'en' else '' }}/topic/{{ cat }}/">{{ site.categories[cat][L] }}</a></span>{% if other %}<a href="{{ other }}">{{ T.otherLang }} →</a>{% endif %}</div>
   <h1>{{ head }}</h1>
   <div class="byline"><img src="/assets/musa-emon.webp" alt=""><span>{{ T.by }} <b>{{ T.author }}</b> · {{ when | fmtDate(L) }}</span></div>
   {% if img %}<div class="cover"><img src="{{ img }}" alt="{{ head }}"></div>{% endif %}
+  {% include "ad.njk" %}
   <div class="body">{{ html | safe }}</div>
   {% if xp %}<div class="exp"><div class="h"><img src="/assets/musa-emon.webp" alt="">{{ T.exp }}</div><p>{{ xp }}</p></div>{% endif %}
   <div class="share">

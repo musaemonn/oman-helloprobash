@@ -1,0 +1,5 @@
+---
+permalink: /search-en.json
+eleventyExcludeFromCollections: true
+---
+[{% for p in collections.postsEn %}{"u":{{ ('/en/' + (p.data.slug or p.page.fileSlug) + '/') | json | safe }},"t":{{ (p.data.title_en + " " + site.categories[p.data.category].en + " " + ((p.data.body_en | md) | strip) + " " + (p.data.experience_en or "")) | json | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]

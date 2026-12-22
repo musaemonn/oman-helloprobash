@@ -1,0 +1,6 @@
+{#- Own-brand ads: MusaFly on travel topics, Hello Founders on business. Always in English. -#}
+{%- if cat == "travel" or cat == "visa" -%}
+<aside class="bnr mf" aria-label="Advertisement"><i>Ad</i><a class="m" href="https://musafly.com" target="_blank" rel="noopener sponsored"><img src="/assets/ad-musafly.png" alt="MusaFly" width="420" height="143"><b>Visa &amp; Ticket</b></a><a class="go" href="https://wa.me/96894578538?text={{ 'Hello MusaFly, I need help with a visa / ticket.' | urlencode }}" target="_blank" rel="noopener sponsored">+968 94578538</a></aside>
+{%- elif cat == "business" -%}
+<aside class="bnr hf" aria-label="Advertisement"><i>Ad</i><a class="m" href="https://hellofoundershq.com" target="_blank" rel="noopener sponsored"><img src="/assets/ad-hellofounders.png" alt="Hello Founders" width="400" height="180"><b>Company Setup in Oman</b></a><a class="go" href="https://wa.me/96894578538?text={{ 'Hello Hello Founders, I want to set up a company in Oman.' | urlencode }}" target="_blank" rel="noopener sponsored">+968 94578538</a></aside>
+{%- endif %}

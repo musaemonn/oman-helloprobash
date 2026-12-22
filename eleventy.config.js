@@ -1,6 +1,9 @@
 const markdownIt = require("markdown-it");
 const md = markdownIt({ html: true, linkify: true });
 module.exports = function (cfg) {
+  cfg.setLibrary("md", markdownIt({ html: true, linkify: true, breaks: true }).disable("code"));
+  ["admin", "functions", "README.md"].forEach((x) => cfg.ignores.add(x));
+  cfg.addFilter("byCat", (list, cat) => (list || []).filter((p) => p.data.category === cat));
   cfg.addPassthroughCopy("assets");
   cfg.addPassthroughCopy("admin");
   cfg.addPassthroughCopy({ "robots.txt": "robots.txt" });

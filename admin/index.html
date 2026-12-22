@@ -1,5 +1,60 @@
-<!DOCTYPE html><html lang="bn"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>লেখার প্যানেল · হ্যালো ওমান</title>
-<meta http-equiv="refresh" content="0;url=https://app.pagescms.org/github/musaemonn/oman-helloprobash/main/collection/posts">
-<style>body{font-family:sans-serif;display:grid;place-items:center;height:100vh;margin:0;background:#0D2266;color:#fff;text-align:center}a{color:#fff}</style></head>
-<body><div><p>লেখার প্যানেল খুলছে…</p><p><a href="https://app.pagescms.org/github/musaemonn/oman-helloprobash/main/collection/posts">এখানে চাপুন</a></p></div></body></html>
+<!DOCTYPE html><html lang="bn"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hello Oman Post</title><link rel="manifest" href="/admin/manifest.webmanifest"><link rel="icon" href="/admin/icon-192.png"><link rel="apple-touch-icon" href="/admin/icon-192.png"><meta name="theme-color" content="#0D2266"><meta name="apple-mobile-web-app-title" content="Hello Oman">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0D2266;--red:#E8231B;--line:#DDE2EE;--mut:#5B6475}*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+body{font:17px/1.6 'Hind Siliguri',system-ui,sans-serif;color:#111827;background:#F3F5FB;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 16px 12px}header b{font-size:19px}header img{width:34px;height:34px;border-radius:9px}
+header div{display:flex;align-items:center;gap:10px}main{max-width:640px;margin:0 auto;padding:16px}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 16px;cursor:pointer;background:#E6EBF7;color:var(--navy);text-decoration:none;display:inline-block;text-align:center}header button{background:rgba(255,255,255,.16);color:#fff;padding:7px 13px}
+.red{background:var(--red);color:#fff}.navy{background:var(--navy);color:#fff}button:disabled{opacity:.55}
+label{display:block;font-weight:700;color:var(--navy);margin:16px 0 6px}input,textarea{width:100%;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff}textarea{min-height:240px;resize:vertical}#xp{min-height:110px}input:focus,textarea:focus{outline:2px solid #1565D8;border-color:#1565D8}
+.cats{display:flex;flex-wrap:wrap;gap:8px}.cats button{padding:8px 14px;border-radius:99px;background:#fff;border:1.5px solid var(--line);font-weight:600;font-size:15px}.cats button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.photo{display:block;margin:0;border:2px dashed #9DB2DE;border-radius:14px;background:#fff;text-align:center;padding:20px;cursor:pointer}.photo img{max-width:100%;max-height:240px;border-radius:10px;display:block;margin:0 auto 8px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center}.bar button{flex:1;max-width:300px;padding:14px 8px}
+.item{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;color:#111827}.item b{display:block;line-height:1.4}.item span{font-size:14px;font-weight:400;color:var(--mut)}.tag{display:inline-block;border-radius:99px;padding:1px 10px;font-weight:700!important;font-size:13px!important;background:#FFF0C9;color:#7A5200!important}.tag.p{background:#DDF5E5;color:#14663A!important}
+.msg{border-radius:12px;padding:12px 14px;margin-bottom:14px;background:#DDF5E5;color:#14532D}.msg.e{background:#FDE5E3;color:#9B1C1C}.msg a{color:inherit;font-weight:700}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.card ol{padding-left:22px;margin:10px 0}.card li{margin-bottom:10px}.mut{color:var(--mut);font-size:15px}.del{background:none;color:var(--red);width:100%;margin-top:18px}
+</style></head><body>
+<header><div><img src="/admin/icon-192.png" alt=""><b id="ht">হ্যালো ওমান</b></div><button id="back" hidden>← তালিকা</button><button id="out" hidden>বের হোন</button></header>
+<main><div id="msg" class="msg" role="status" hidden></div>
+<section id="load" class="mut">খুলছে…</section>
+<section id="login" class="card" hidden><h2>প্রথমবার চালু করুন</h2><p class="mut">এই কাজ একবারই করতে হবে। এরপর অ্যাপ খুললেই সরাসরি লিখতে পারবেন।</p>
+<ol><li>নিচের বাটনে চাপুন, আপনার GitHub খুলবে।<br><a class="btn navy" style="margin-top:8px" target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new?name=Hello+Oman+App&description=Hello+Oman+posting+app&target_name=musaemonn&expires_in=366&contents=write">GitHub-এ চাবি বানান</a></li>
+<li><b>Repository access</b> থেকে <b>Only select repositories</b> চেপে শুধু <b>oman-helloprobash</b> বাছাই করুন।</li><li><b>Permissions</b>-এ <b>Contents: Read and write</b> আছে কি না দেখে নিন।</li><li><b>Generate token</b> চেপে যে লেখাটা আসবে কপি করে নিচে দিন।</li></ol>
+<form id="lf"><label for="tk">চাবি (token)</label><input id="tk" type="password" autocomplete="off" placeholder="github_pat_…" required><button class="red" style="width:100%;margin-top:12px">চালু করুন</button></form>
+<p class="mut" style="margin-top:12px">এই চাবি কাউকে দেবেন না, চ্যাটেও না। এটা শুধু এই ফোনে থাকবে।</p></section>
+<section id="list" hidden><div id="items"></div></section>
+<section id="edit" hidden><label for="ti" style="margin-top:0">শিরোনাম</label><input id="ti" maxlength="250" placeholder="যেমন: ওমানে ড্রাইভিং লাইসেন্স করার নিয়ম">
+<label>বিষয়</label><div class="cats" id="cats"></div>
+<label for="ph">ছবি</label><label class="photo"><img id="pv" alt="" hidden><span id="pt">📷 ছবি তুলুন বা গ্যালারি থেকে দিন</span><input id="ph" type="file" accept="image/*" hidden></label><button id="rp" class="del" style="margin:0" hidden>ছবি সরান</button>
+<label for="bo">মূল লেখা</label><textarea id="bo" placeholder="যা মনে আসে লিখুন…"></textarea>
+<label for="xp">আমার অভিজ্ঞতা (ইচ্ছা হলে)</label><textarea id="xp" placeholder="নিজের দেখা বা করা কোনো ঘটনা"></textarea>
+<button id="del" class="del" hidden>🗑 লেখাটা মুছে ফেলুন</button></section></main>
+<div class="bar" id="lb" hidden><button class="red" id="new">✏️ নতুন পোস্ট</button></div>
+<div class="bar" id="eb" hidden><button id="dr">ড্রাফট রাখুন</button><button class="red" id="pu">পোস্ট করুন</button></div>
+<script>
+var $=function(i){return document.getElementById(i)},CATS={visa:"ভিসা ও কাগজপত্র",business:"ব্যবসা ও কোম্পানি",jobs:"চাকরি ও বেতন",money:"টাকা ও রেমিট্যান্স",travel:"ঘোরাঘুরি",life:"প্রবাস জীবন",law:"আইন ও নিয়ম"},posts=[],cur=null,cat="life",photo=null,rmPhoto=false,dirty=false;
+var mem={get:function(){try{return JSON.parse(localStorage.getItem("ho_draft"))}catch(e){return null}},set:function(v){try{v?localStorage.setItem("ho_draft",JSON.stringify(v)):localStorage.removeItem("ho_draft")}catch(e){}}};
+function say(t,err,link){var m=$("msg");m.hidden=!t;m.className="msg"+(err?" e":"");m.textContent=t||"";if(link){var a=document.createElement("a");a.href=link;a.target="_blank";a.textContent=" লেখাটা দেখুন →";m.appendChild(a)}if(t)scrollTo(0,0)}
+function view(v){["load","login","list","edit"].forEach(function(x){$(x).hidden=x!==v});$("lb").hidden=v!=="list";$("eb").hidden=v!=="edit";$("back").hidden=v!=="edit";$("out").hidden=v!=="list";$("ht").textContent=v==="edit"?(cur?"লেখা বদলান":"নতুন পোস্ট"):"হ্যালো ওমান"}
+function api(p,b){return fetch("/api/"+p,b?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}:{cache:"no-store"}).then(function(r){return r.json().catch(function(){return{error:"সার্ভার থেকে উত্তর আসেনি।"}}).then(function(j){if(r.status===401&&p!=="login"){view("login");throw new Error("আবার চাবি দিয়ে চালু করুন।")}if(!r.ok)throw new Error(j.error);return j})},function(){throw new Error("ইন্টারনেট নেই মনে হচ্ছে। লেখা হারায়নি, আবার চেষ্টা করুন।")})}
+function refresh(){return api("posts").then(function(l){posts=l;var b=$("items");b.textContent=l.length?"":"এখনো কোনো লেখা নেই।";l.forEach(function(p){var e=document.createElement("button"),t=document.createElement("b"),s=document.createElement("span"),g=document.createElement("span");e.className="item";t.textContent=p.title;g.className="tag"+(p.status==="publish"?" p":"");g.textContent=p.status==="publish"?"সাইটে আছে":"ড্রাফট";s.textContent="  "+(CATS[p.category]||"")+" · "+p.date;e.append(t,g,s);e.onclick=function(){say("");open(p)};b.appendChild(e)});view("list")})}
+function pick(c){cat=c;[].forEach.call($("cats").children,function(x){x.classList.toggle("on",x.dataset.c===c)})}
+function pic(src){$("pv").hidden=!src;if(src)$("pv").src=src;else $("pv").removeAttribute("src");$("pt").textContent=src?"অন্য ছবি দিতে চাপুন":"📷 ছবি তুলুন বা গ্যালারি থেকে দিন";$("rp").hidden=!src}
+function open(p){cur=p;photo=null;rmPhoto=false;dirty=false;var d=p||mem.get()||{};$("ti").value=d.title||"";$("bo").value=d.body||"";$("xp").value=d.experience||"";pick(d.category||"life");pic(p&&p.image);$("ph").value="";$("del").hidden=!p;$("dr").textContent=p&&p.status==="publish"?"সাইট থেকে নামান":"ড্রাফট রাখুন";$("pu").textContent=p&&p.status==="publish"?"আপডেট করুন":"পোস্ট করুন";view("edit");scrollTo(0,0)}
+function keep(){dirty=true;if(!cur)mem.set({title:$("ti").value,body:$("bo").value,experience:$("xp").value,category:cat})}
+Object.keys(CATS).forEach(function(c){var b=document.createElement("button");b.type="button";b.dataset.c=c;b.textContent=CATS[c];b.onclick=function(){pick(c);keep()};$("cats").appendChild(b)});
+["ti","bo","xp"].forEach(function(i){$(i).addEventListener("input",keep)});
+$("ph").onchange=function(){var f=this.files[0];if(!f)return;var u=URL.createObjectURL(f),i=new Image();i.onload=function(){var k=Math.min(1,1600/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);photo=c.toDataURL("image/jpeg",.85);rmPhoto=false;dirty=true;pic(photo);URL.revokeObjectURL(u)};i.onerror=function(){say("এই ছবিটা খোলা গেল না। অন্য ছবি দিন।",1)};i.src=u};
+$("rp").onclick=function(){photo=null;rmPhoto=true;dirty=true;$("ph").value="";pic("")};
+function busy(on){["dr","pu","del"].forEach(function(b){$(b).disabled=on})}
+function save(pub){if(!$("ti").value.trim())return say("শিরোনাম লিখুন",1);if(pub&&!$("bo").value.trim())return say("মূল লেখা খালি",1);var b=pub?$("pu"):$("dr"),o=b.textContent;busy(true);b.textContent="হচ্ছে…";
+api("save",{file:cur&&cur.file,sha:cur&&cur.sha,title:$("ti").value,body:$("bo").value,experience:$("xp").value,category:cat,publish:pub,photo:photo,removePhoto:rmPhoto}).then(function(r){if(!cur)mem.set(null);dirty=false;return refresh().then(function(){pub?say("✅ হয়ে গেছে! ১-২ মিনিটের মধ্যে সাইটে দেখা যাবে।",0,"/"+r.slug+"/"):say("✅ ড্রাফট রাখা হয়েছে। এটা সাইটে দেখা যাবে না।")})}).catch(function(e){say(e.message,1)}).then(function(){busy(false);b.textContent=o})}
+$("pu").onclick=function(){save(true)};$("dr").onclick=function(){save(false)};$("new").onclick=function(){say("");open(null)};
+var sure=0;$("back").onclick=function(){if(cur&&dirty&&Date.now()-sure>4000){sure=Date.now();return say("বদলানো লেখা সেভ হয়নি। তবু যেতে চাইলে আবার চাপুন।",1)}say("");view("list")};
+var ds=0;$("del").onclick=function(){if(Date.now()-ds>5000){ds=Date.now();this.textContent="সত্যিই মুছবেন? আবার চাপুন";var t=this;setTimeout(function(){t.textContent="🗑 লেখাটা মুছে ফেলুন"},5000);return}busy(true);api("delete",{file:cur.file,sha:cur.sha}).then(refresh).then(function(){say("মুছে ফেলা হয়েছে।")}).catch(function(e){say(e.message,1)}).then(function(){busy(false)})};
+$("lf").onsubmit=function(e){e.preventDefault();api("login",{token:$("tk").value}).then(function(){$("tk").value="";return refresh()}).then(function(){say("✅ চালু হয়েছে! এখন যেকোনো সময় পোস্ট করতে পারবেন।")}).catch(function(x){say(x.message,1)})};
+$("out").onclick=function(){api("logout",{}).then(function(){view("login")})};
+refresh().catch(function(e){if($("login").hidden){view("list");say(e.message,1)}});
+</script></body></html>
